@@ -523,7 +523,7 @@ HRANA01	1778	out_of_stock
 HRANA01	1786	in_stock
 HRANA01	1787	out_of_stock
 HRANA01	1788	in_stock
-HRANA01	1789	in_stock
+HRANA01	1789	out_of_stock
 HRANA01	179	in_stock
 HRANA01	1790	in_stock
 HRANA01	1791	in_stock
@@ -711,7 +711,7 @@ HRANA01	631	in_stock
 HRANA01	634	in_stock
 HRANA01	64	in_stock
 HRANA01	643	in_stock
-HRANA01	644	in_stock
+HRANA01	644	out_of_stock
 HRANA01	645	in_stock
 HRANA01	667	in_stock
 HRANA01	668	in_stock
@@ -876,7 +876,6 @@ HRANA01	987	in_stock
 HRANA01	988	in_stock
 HRANA01	99	out_of_stock
 HRANA01	990	out_of_stock
-HRANA01	991	out_of_stock
 HRANA01	994	in_stock
 HRANA01	996	in_stock
 HRANA01	999	in_stock
